@@ -77,7 +77,17 @@ nama_dihapus = [
     "Benteng Buton Baubau",
     "Kebun Binatang Medan Zoo",
     "Medan Zoo",
-    "Masjid Istiqlal Jakarta"
+    "Masjid Istiqlal Jakarta",
+    "Bukit Asah Karangasem",
+    "Bukit Jempol",
+    "Mall Plaza Balikpapan",
+    "Plaza Balikpapan",
+    "Mall Tanjung Bunga",
+    "Mall Sulteng",
+    "Museum Keramik",
+    "Pantai Mandalika",
+    "Kebun Raya Malang",
+    "Benteng Baluwarti"
 ]
 
 # 3. Menghapus nama destinasi yang terdapat dalam daftar
